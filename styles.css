@@ -1,0 +1,179 @@
+@font-face {
+    font-family: "PP Neue Montreal";
+    src: url(./font/NeueMontreal-Medium.otf);
+}
+
+@font-face {
+    font-family: "FK Screamer";
+    src: url(./font/FK-Screamer.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html, body {
+    width: 100%;
+    height: auto;
+    font-family: "PP Neue Montreal";
+    overflow-x: hidden;
+}
+
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1{
+    text-transform: uppercase;
+    font-family: "FK Screamer";
+    font-weight: lighter;
+    font-size: 64px;
+    line-height: 1;
+}
+
+h1 span{
+    color: #ff6b00;
+}
+
+p{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+section {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero, .outro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+}
+
+.hero h1, .outro h1{
+    text-align: center;
+    font-size: 80px;
+}
+
+.bg-img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;   /* DO NOT USE 100vw! */
+    height: 100%;  /* DO NOT USE 100vh! */
+    pointer-events: none;
+}
+
+
+
+.sticky {
+    height: 100vh; /* This matches stickyHeight */
+}
+
+
+canvas .outline-layer{
+    z-index: 1;
+}
+
+canvas .fill-layer{
+    z-index: 10;
+}
+
+.cards{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    will-change: transform;
+    z-index: 2;
+}
+
+.card{
+    position: relative;
+    width: 10%;
+    height: 75%;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1.5em;
+}
+
+.card-img,
+.card-title{
+    
+    overflow: hidden;
+}
+
+.card-title{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: clip;
+}
+
+.lenis.lenis-smooth iframe{
+    pointer-events: none;
+}
+
+/* Width */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #000;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #ff6b00;
+    border-radius: 10px;
+}
+
+/* Hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #ff7f22;
+}
+
+.orange {
+    color: #ff6b00;
+}
+
+
+@media(max-width: 900px){
+    .card{
+        width: 25%;
+    }
+}
